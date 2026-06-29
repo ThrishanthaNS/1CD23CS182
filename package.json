@@ -1,0 +1,13 @@
+{
+  "name": "@affordmed/logging-middleware",
+  "version": "1.0.0",
+  "description": "Reusable logging middleware for frontend and backend applications",
+  "type": "module",
+  "main": "./Campus-Evaluation-FE/logging-middleware/src/index.js",
+  "exports": {
+    ".": "./Campus-Evaluation-FE/logging-middleware/src/index.js"
+  },
+  "scripts": {
+    "test:smoke": "node ./Campus-Evaluation-FE/logging-middleware/scripts/smoke-test.js"
+  }
+}

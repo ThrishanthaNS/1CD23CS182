@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Campus Notifications - Top Priority</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Campus Notifications</h1>
+      <p class="sub">Top unread notifications by priority and recency</p>
+
+      <section class="controls">
+        <label for="limit">Top N</label>
+        <input id="limit" type="number" min="1" max="50" value="10" />
+        <button id="loadBtn">Load</button>
+      </section>
+
+      <p id="status" class="status"></p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Type</th>
+            <th>Message</th>
+            <th>Timestamp</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
